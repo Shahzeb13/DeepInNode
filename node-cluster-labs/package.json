@@ -1,0 +1,20 @@
+{
+  "name": "cluster-labs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "single": "node single.js",
+    "cluster": "node cluster.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "autocannon": "^8.0.0"
+  }
+}
