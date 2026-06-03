@@ -5,6 +5,9 @@
   "main": "index.js",
   "scripts": {
     "single": "node single.js",
+    "event" :"node event.js",
+    "Escape" : "node progEsc",
+    "cusEve" :"node cusEve",
     "cluster": "node cluster.js"
   },
   "keywords": [],
